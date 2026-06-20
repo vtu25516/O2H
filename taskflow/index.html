@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - SaaS Landing Page</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                TaskFlow
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeBtn">🌙</button>
+                <i class="fas fa-bars menu-icon" id="menuBtn"></i>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Flow Through Work Effortlessly</h1>
+
+            <p>
+                TaskFlow helps teams organize, collaborate and deliver projects
+                faster than ever before.
+            </p>
+
+            <button class="btn">
+                Get Started
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="timages/Web_Photo_Editor.jpg"
+                alt="TaskFlow Dashboard">
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section id="features">
+
+        <h2>Features</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <img src="timages/clock.png" alt="Time Tracking">
+                <h3>Time Tracking</h3>
+                <p>Track project progress and deadlines efficiently.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="timages/team.png" alt="Team Collaboration">
+                <h3>Team Collaboration</h3>
+                <p>Work together seamlessly across departments.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="timages/growth.png" alt="Analytics">
+                <h3>Analytics</h3>
+                <p>Gain insights through real-time reporting.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="timages/lock.png" alt="Security">
+                <h3>Advanced Security</h3>
+                <p>Protect business data with secure access.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="timages/bell.png" alt="Notifications">
+                <h3>Notifications</h3>
+                <p>Stay updated with instant alerts and reminders.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="timages/cloud.png" alt="Cloud Sync">
+                <h3>Cloud Sync</h3>
+                <p>Access your projects from anywhere, anytime.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Pricing -->
+
+    <section id="pricing">
+
+        <h2>Pricing Plans</h2>
+
+        <div class="pricing-grid">
+
+            <div class="price-card">
+                <h3>Starter</h3>
+                <h1>$9</h1>
+                <p>Perfect for individuals and freelancers.</p>
+            </div>
+
+            <div class="price-card recommended">
+                <h3>Professional</h3>
+                <h1>$29</h1>
+                <p>Ideal for growing teams and businesses.</p>
+            </div>
+
+            <div class="price-card">
+                <h3>Enterprise</h3>
+                <h1>$99</h1>
+                <p>Advanced features for large organizations.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="name" placeholder="Your Name">
+            <span class="error" id="nameError"></span>
+
+            <input type="email" id="email" placeholder="Your Email">
+            <span class="error" id="emailError"></span>
+
+            <textarea id="message" rows="5"
+                placeholder="Your Message"></textarea>
+            <span class="error" id="messageError"></span>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Blog Posts -->
+
+    <section id="blogs">
+
+        <h2>Latest Posts</h2>
+
+        <div id="loading">
+            Loading Latest Articles...
+        </div>
+
+        <div id="posts"></div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 TaskFlow. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    
+</body>
+<script src="nam.js"></script>
+
+</html>
